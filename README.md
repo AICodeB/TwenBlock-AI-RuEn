@@ -59,12 +59,7 @@
 
 ### Обновление с 4.4 до 4.5
 
-1. Сохраните проект, закройте TwenBlock и сделайте резервную копию папки `app`.
-2. Распакуйте `TwenBlock_RU_EN_4.5_Patch.zip` в отдельную папку.
-3. Скопируйте папку `app` из `RU_EN` в каталог с `twenblock_RU_EN.exe`. Объедините папки и подтвердите замену 34 файлов JavaScript. Файл запуска остаётся прежним.
-4. Запустите программу. При создании ссылки на проект используйте полную ссылку. Автоматическое сокращение через Google отключено.
-
-> **Для публикации на GitHub** используйте полный комплект 4.5. В нём исправлены и 17 копий скриптов в `ORIGINAL`. Если вы обновляете распакованный комплект вручную, обновите обе папки — `RU_EN` и `ORIGINAL`. В старых архивах и истории Git ключ может сохраняться. Обновление не отзывает ключ и не меняет историю репозитория.
+Используйте полный комплект 4.5. В нём исправлены и 17 копий скриптов в `ORIGINAL`. Если вы обновляете распакованный комплект вручную, обновите обе папки — `RU_EN` и `ORIGINAL`. В старых архивах и истории Git ключ может сохраняться. Обновление не отзывает ключ и не меняет историю репозитория.
 
 ### Как сменить язык
 
@@ -167,12 +162,7 @@ Supported platforms include ASRPRO, APM32F103, TW32F003, ESP32C3, C51, STC12, ST
 
 ### Updating from 4.4 to 4.5
 
-1. Save your project, close TwenBlock and back up the `app` folder.
-2. Extract `TwenBlock_RU_EN_4.5_Patch.zip` to a separate folder.
-3. Copy the `app` folder from `RU_EN` into the directory containing `twenblock_RU_EN.exe`. Merge the folders and replace the 34 matching JavaScript files. Keep the existing launcher.
-4. Start TwenBlock. When sharing a project, use the full link. Automatic shortening through Google is disabled.
-
-> **For GitHub releases**, use the full 4.5 package. It also includes 17 corrected script copies in `ORIGINAL`. If you patch an unpacked distribution manually, update both `RU_EN` and `ORIGINAL`. Older archives and Git history may still contain the key. This update does not revoke the key or rewrite repository history.
+Use the full 4.5 package. It also includes 17 corrected script copies in `ORIGINAL`. If you patch an unpacked distribution manually, update both `RU_EN` and `ORIGINAL`. Older archives and Git history may still contain the key. This update does not revoke the key or rewrite repository history.
 
 ### Switching languages
 
