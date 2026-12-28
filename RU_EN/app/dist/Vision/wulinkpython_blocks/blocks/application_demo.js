@@ -1,1 +1,0 @@
-goog.require("Blockly.Blocks"),Blockly.Blocks.app_back_handle={init:function(){this.jsonInit({message0:"Apply Возвращение",previousStatement:null,nextStatement:null,colour:135,tooltip:"Применять обработку, связанную с возвратом",helpUrl:""})}};

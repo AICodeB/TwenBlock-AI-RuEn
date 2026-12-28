@@ -1,1 +1,0 @@
-goog.require("Blockly.Blocks"),Blockly.Blocks.app_back_handle={init:function(){this.jsonInit({message0:"Apply Return",previousStatement:null,nextStatement:null,colour:135,tooltip:"Apply processing, returnable",helpUrl:""})}};
