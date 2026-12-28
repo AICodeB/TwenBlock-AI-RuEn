@@ -17,7 +17,6 @@
 - [Скачать Tianwen Block AI 2026 с Google Диска](https://drive.google.com/file/d/1j9sc1b6IW1iR2B7MuSE9mij4BpVSJQJD/view?usp=sharing)
 - [Скачать ZIP с сайта twen51.com](http://twen51.com/video/new/zipfiles/aisoftware_download/twenBlock_AI_2026_1207.zip)
 
-<<<<<<< HEAD
 **RU/EN 5.1** — неофициальное обновление для установленной TwenBlock AI **0.2.12** под Windows. Ссылки выше ведут к базовой программе. Для обновления нужен отдельный пакет `TwenBlock_AI_0.2.12_RU_EN_5.1_FULL.zip`.
 =======
 ### Двуязычный интерфейс RU/EN
