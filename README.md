@@ -17,7 +17,19 @@
 - [Скачать Tianwen Block AI 2026 с Google Диска](https://drive.google.com/file/d/1j9sc1b6IW1iR2B7MuSE9mij4BpVSJQJD/view?usp=sharing)
 - [Скачать ZIP с сайта twen51.com](http://twen51.com/video/new/zipfiles/aisoftware_download/twenBlock_AI_2026_1207.zip)
 
+<<<<<<< HEAD
 **RU/EN 5.1** — неофициальное обновление для установленной TwenBlock AI **0.2.12** под Windows. Ссылки выше ведут к базовой программе. Для обновления нужен отдельный пакет `TwenBlock_AI_0.2.12_RU_EN_5.1_FULL.zip`.
+=======
+### Двуязычный интерфейс RU/EN
+
+**RU/EN 4.5** — неофициальное обновление интерфейса для установленной программы. Если вы устанавливаете TwenBlock впервые, сначала скачайте программу по одной из ссылок выше. Затем установите полный пакет перевода. Если у вас уже есть RU/EN 4.4, достаточно обновления.
+
+| Параметр | Значение |
+| --- | --- |
+| Требуемая версия TwenBlock AI | 0.2.12 от 7 декабря 2026 года |
+| Файл запуска | `twenblock_RU_EN.exe` |
+| Язык при первом запуске | Русский |
+>>>>>>> 76fa91db787af4b9780ab55db8170be2f2929f1a
 
 ### История изменений
 
@@ -46,10 +58,14 @@
 
 ### Установка и обновление
 
+<<<<<<< HEAD
 1. Сохраните проект и закройте TwenBlock. Проверьте версию в `version.json` рядом с `twenblock.exe`. Сделайте резервную копию установки, проектов, моделей и списков фраз.
 2. Распакуйте пакет в отдельную папку. Из `RU_EN` скопируйте **`app`, `asrpro` и `twenblock_RU_EN.exe`** в каталог с `twenblock.exe`. Объедините одноимённые папки с заменой совпадающих файлов. Сохраните `_internal` и остальные файлы программы.
 3. Проверьте, что `asrpro` и `toolchains` находятся рядом. Папку `Speech` храните отдельно от собственных списков. Папку `ORIGINAL` при установке не копируйте.
 4. Запустите `twenblock_RU_EN.exe`. При первом запуске выбран русский язык. Для отката восстановите резервную копию установки и проекта. Файлы на плате при этом не меняются.
+=======
+Используйте полный комплект 4.5. В нём исправлены и 17 копий скриптов в `ORIGINAL`. Если вы обновляете распакованный комплект вручную, обновите обе папки — `RU_EN` и `ORIGINAL`. В старых архивах и истории Git ключ может сохраняться. Обновление не отзывает ключ и не меняет историю репозитория.
+>>>>>>> 76fa91db787af4b9780ab55db8170be2f2929f1a
 
 ### Как сменить язык
 
@@ -106,7 +122,19 @@ Supported platforms include ASRPRO, APM32F103, TW32F003, ESP32C3, C51, STC12, ST
 - [Download Tianwen Block AI 2026 from Google Drive](https://drive.google.com/file/d/1j9sc1b6IW1iR2B7MuSE9mij4BpVSJQJD/view?usp=sharing)
 - [Download the ZIP from twen51.com](http://twen51.com/video/new/zipfiles/aisoftware_download/twenBlock_AI_2026_1207.zip)
 
+<<<<<<< HEAD
 **RU/EN 5.1** is an unofficial update for an existing installation of TwenBlock AI **0.2.12** on Windows. The links above download the base application. The update requires the separate `TwenBlock_AI_0.2.12_RU_EN_5.1_FULL.zip` package.
+=======
+### Bilingual RU/EN interface
+
+**RU/EN 4.5** is an unofficial interface update for an existing installation. If you are new to TwenBlock, first install the application from either link above. Then install the full language pack. If you already have RU/EN 4.4, use the smaller patch.
+
+| Item | Value |
+| --- | --- |
+| Required TwenBlock AI version | 0.2.12, December 7, 2026 |
+| Launcher | `twenblock_RU_EN.exe` |
+| First launch | Russian |
+>>>>>>> 76fa91db787af4b9780ab55db8170be2f2929f1a
 
 ### Release history
 
@@ -135,10 +163,14 @@ Supported platforms include ASRPRO, APM32F103, TW32F003, ESP32C3, C51, STC12, ST
 
 ### Installation and updates
 
+<<<<<<< HEAD
 1. Save your project and close TwenBlock. Check `version.json` beside `twenblock.exe`. Back up the installation, projects, models and phrase lists.
 2. Extract the package separately. Copy **`app`, `asrpro` and `twenblock_RU_EN.exe`** from `RU_EN` into the folder containing `twenblock.exe`. Merge directories and replace matching files. Keep `_internal` and all other application files.
 3. Verify that `asrpro` and `toolchains` are sibling directories. Keep `Speech` separate from your own lists. Leave `ORIGINAL` out of the installation.
 4. Launch `twenblock_RU_EN.exe`. Russian is the default language. To roll back, restore your installation and project backups. This leaves the board firmware unchanged.
+=======
+Use the full 4.5 package. It also includes 17 corrected script copies in `ORIGINAL`. If you patch an unpacked distribution manually, update both `RU_EN` and `ORIGINAL`. Older archives and Git history may still contain the key. This update does not revoke the key or rewrite repository history.
+>>>>>>> 76fa91db787af4b9780ab55db8170be2f2929f1a
 
 ### Switching languages
 
@@ -181,3 +213,9 @@ Sampling can miss short peaks in memory usage. The reported `free` value does no
 ---
 
 
+<<<<<<< HEAD
+=======
+Контрольные суммы относятся только к двум архивам перевода 4.5. Для проверки выполните в PowerShell команду для скачанного файла и сравните результат с таблицей.
+
+These checksums apply only to the two 4.5 language pack archives. Run the command for your download in PowerShell and compare the result with the table.
+>>>>>>> 76fa91db787af4b9780ab55db8170be2f2929f1a
